@@ -64,8 +64,8 @@ El jugador inicia frente a un NPC (Mapache). Al activar la misión, el tiempo co
 
 ---
 
-## 📹 Demonstration Video
-You can see how the game works at the following link:
+## 📹 Video demostrativo
+Puedes ver cómo funciona el juego en el siguiente enlace:
 
 👉 [Watch video on Google Drive](https://drive.google.com/file/d/1xRIey6uiKfipH9PkLM5k3Fwfd0R-krY_/view?usp=drive_link)
 
