@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: d0d95ebf453c0e94ab33122e154f3ce3
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - collectSound: {fileID: 8300000, guid: 553f1d03da54003479f6ff63d3155919, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
